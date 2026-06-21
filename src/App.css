@@ -1,0 +1,48 @@
+.weather-app {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+form { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+form input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+form button {
+  padding: 0.75rem 1.25rem;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.error { color: #e74c3c; }
+.weather-card {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.current { margin: 1rem 0; }
+.temp { font-size: 3.5rem; font-weight: 800; display: block; }
+.details { display: flex; justify-content: center; gap: 1.5rem; font-size: 0.9rem; margin: 1rem 0; flex-wrap: wrap; }
+
+.forecast { margin-top: 1.5rem; }
+.forecast-grid { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-top: 0.75rem; }
+.forecast-day {
+  background: rgba(255,255,255,0.2);
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+}
